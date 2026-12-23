@@ -75,9 +75,9 @@ def render(merges, commits):
             label = "Commits"
         total = stars[name]
         display = str(total) if total < 1000 else f"{total / 1000:.1f}k"
-        row = f"**[{name}]({url})** · ★ {display} · [{label}]({link})"
+        row = f"**[{name}]({url})** · ★ {display}\\\n[{label}]({link})"
         if highlight := HIGHLIGHTS.get(name.lower()):
-            row += "\\\n" + highlight
+            row += " · " + highlight
         entries.append(row)
     return "\n\n".join(entries)
 
