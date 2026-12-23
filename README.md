@@ -3,10 +3,10 @@
 ## Open source contributions
 
 <!-- contributions:start -->
-**[python/typeshed](https://github.com/python/typeshed)** · ★ 5,167 · [2 merged PRs](https://github.com/python/typeshed/pulls?q=is%3Apr+is%3Amerged+author%3Avetoul)\
+**[python/typeshed](https://github.com/python/typeshed)** · ★ 5.2k · [2 merged PRs](https://github.com/python/typeshed/pulls?q=is%3Apr+is%3Amerged+author%3Avetoul)\
 Improved type hints for `boltons` and `jsonschema`.
 
-**[Querz/mcaselector](https://github.com/Querz/mcaselector)** · ★ 5,064 · [3 merged PRs](https://github.com/Querz/mcaselector/pulls?q=is%3Apr+is%3Amerged+author%3Avetoul)\
+**[Querz/mcaselector](https://github.com/Querz/mcaselector)** · ★ 5.1k · [3 merged PRs](https://github.com/Querz/mcaselector/pulls?q=is%3Apr+is%3Amerged+author%3Avetoul)\
 Fixed map caching and chunk selection in Minecraft worlds.
 <!-- contributions:end -->
 
